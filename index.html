@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR" data-tema="claro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ferraz Arquitetura — residências e interiores em São Paulo</title>
+<meta name="description" content="Escritório de arquitetura especializado em residências de médio porte: projeto, detalhamento e acompanhamento de obra.">
+<meta name="theme-color" content="#171512">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="wrap topo__linha">
+    <a class="marca" href="#inicio">Ferraz<span>Arquitetura</span></a>
+    <nav id="nav" aria-label="Principal">
+      <a href="#projetos">Projetos</a>
+      <a href="#processo">Processo</a>
+      <a href="#escritorio">Escritório</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="topo__acoes">
+      <button id="tema" class="icone" aria-label="Alternar tema" title="Alternar tema">◐</button>
+      <button id="menu" class="icone menu" aria-expanded="false" aria-controls="nav" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<main id="conteudo">
+  <section class="hero" id="inicio">
+    <div class="wrap hero__grade">
+      <div>
+        <p class="kicker">São Paulo · desde 2014</p>
+        <h1>Casas que envelhecem bem: luz, material e detalhe pensados para durar.</h1>
+        <p class="hero__sub">Projetamos residências de 120 a 400 m² e acompanhamos a obra até o último detalhe. Escopo fechado por etapa, com desenho executivo e orçamento conferido antes da compra.</p>
+        <div class="hero__acoes">
+          <a class="botao" href="#contato">Falar sobre um projeto</a>
+          <a class="botao botao--texto" href="#projetos">Ver projetos</a>
+        </div>
+      </div>
+      <figure class="hero__imagem" aria-hidden="true">
+        <div class="planta"><span></span><span></span><span></span><span></span></div>
+        <figcaption>Residência Alto de Pinheiros · 240 m² · 2025</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="secao" id="projetos">
+    <div class="wrap">
+      <div class="cabecalho"><h2>Projetos</h2><p>Três tipologias, o mesmo método: entender o terreno, a rotina da família e o orçamento real antes de desenhar.</p></div>
+      <div class="projetos">
+        <article class="projeto"><div class="projeto__img p1"></div><h3>Casa pátio</h3><p>Alto de Pinheiros · 240 m² · Concreto aparente, pátio central e ventilação cruzada.</p><span>2025</span></article>
+        <article class="projeto"><div class="projeto__img p2"></div><h3>Reforma estrutural</h3><p>Vila Madalena · 180 m² · Ampliação com pátio e cozinha integrada, sem perder a fachada.</p><span>2024</span></article>
+        <article class="projeto"><div class="projeto__img p3"></div><h3>Casa de praia</h3><p>Maresias · 210 m² · Madeira certificada, telhado ventilado e baixa manutenção.</p><span>2024</span></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao secao--tom" id="processo">
+    <div class="wrap processo">
+      <div class="cabecalho"><h2>Processo</h2><p>Quatro entregas, com valor e prazo definidos no início de cada uma.</p></div>
+      <ol>
+        <li><h3>1. Estudo</h3><p>Levantamento do terreno, legislação e programa da família. 3 semanas.</p></li>
+        <li><h3>2. Anteprojeto</h3><p>Planta, cortes e volumetria com duas rodadas de ajuste. 6 semanas.</p></li>
+        <li><h3>3. Executivo</h3><p>Detalhamento, memoriais e planilha de materiais para orçamento. 8 semanas.</p></li>
+        <li><h3>4. Obra</h3><p>Visitas quinzenais, conferência de fornecedores e relatório fotográfico.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="secao" id="escritorio">
+    <div class="wrap escritorio">
+      <div><h2>Escritório</h2><p>Somos dois arquitetos e uma equipe de três pessoas. Cada projeto fica com um responsável do estudo à obra — sem repassar para estagiário.</p><p>Atendemos São Paulo e litoral norte. Projetos fora do estado entram por consultoria remota, com visitas mensais.</p></div>
+      <dl>
+        <div><dt>18</dt><dd>obras concluídas</dd></div>
+        <div><dt>92%</dt><dd>clientes por indicação</dd></div>
+        <div><dt>2</dt><dd>arquitetos responsáveis</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="secao secao--escura" id="contato">
+    <div class="wrap contato">
+      <div><h2>Vamos conversar</h2><p>Conte o terreno, a metragem e o que precisa resolver. Respondemos com o escopo da primeira etapa e uma faixa de investimento.</p><p class="contato__nota">Atendimento de segunda a sexta, 9h às 18h.</p></div>
+      <form class="form" id="formContato" novalidate>
+        <label>Nome<input name="nome" required minlength="2" placeholder="Seu nome"></label>
+        <label>E-mail<input name="email" type="email" required placeholder="voce@email.com"></label>
+        <label>Metragem aproximada<input name="metragem" inputmode="numeric" placeholder="180"></label>
+        <label>O que precisa<textarea name="mensagem" rows="3" required minlength="10" placeholder="Reforma de casa dos anos 70, terreno de 300 m²"></textarea></label>
+        <button class="botao" type="submit">Enviar</button>
+        <p class="status" id="status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="rodape"><div class="wrap"><p>Ferraz Arquitetura · Rua Harmonia, 500 — Vila Madalena, São Paulo</p><p>Site de demonstração. Projetos, números e registros são fictícios.</p></div></footer>
+<script src="assets/script.js" defer></script>
+</body>
+</html>
