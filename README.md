@@ -1,5 +1,7 @@
 # Site institucional — Ferraz Arquitetura
 
+[![ci](https://github.com/progmatios23/demo-site-institucional/actions/workflows/ci.yml/badge.svg)](https://github.com/progmatios23/demo-site-institucional/actions/workflows/ci.yml)
+
 Site de posicionamento para escritório de arquitetura. O visitante entende em
 30 segundos o tipo de obra, o método e o que esperar antes de mandar mensagem.
 
