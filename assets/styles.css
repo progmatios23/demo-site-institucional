@@ -71,3 +71,8 @@ nav a:hover{color:var(--tinta)}
   .menu{display:block}
 }
 @media (max-width:560px){.projetos,.processo ol{grid-template-columns:1fr}}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important;animation:none!important}
+}

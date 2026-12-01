@@ -7,7 +7,7 @@ Site de posicionamento para escritório de arquitetura. O visitante entende em
 
 ## O que está pronto
 - layout editorial, responsivo, com tipografia serifada e paleta quente
-- tema claro/escuro persistido em `localStorage`
+- tema claro/escuro persistido em `localStorage` com `aria-pressed`
 - menu mobile acessível, foco visível e `prefers-reduced-motion`
 - seções de projetos, processo em 4 etapas, escritório com números e contato
 - formulário com validação sem backend
@@ -23,6 +23,6 @@ python3 -m http.server 8080
 ## Decisões
 - **Conteúdo antes de imagem.** As capas são composições CSS; nenhum banco de imagem ou peso extra.
 - **Processo com prazo.** Cada etapa diz o que entrega e quanto leva.
-- **Tema escuro de verdade.** Contraste conferido, não é só inverter cores.
+- **Tema escuro de verdade.** Contraste conferido, não é só inverter cores. Respeita `prefers-reduced-motion`.
 
 MIT.
